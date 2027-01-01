@@ -2,7 +2,7 @@
 
 I bring my indisputably great ideas to life. I am also very bad at naming my repos, so a translation table is provided below.
 
-[Click Me!]("https://github.com/dangerouslyconfident/dangerouslyconfident/whatsthis/nice.gif)
+[Click Me!](https://github.com/dangerouslyconfident/dangerouslyconfident/whatsthis/nice.gif)
 
 I'm a developer in Bengaluru, studying computer science at BITS Pilani and CS & AI at Scaler School of Technology.
 
