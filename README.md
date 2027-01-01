@@ -1,8 +1,8 @@
 # Aakash Krishnasamy
 
 I bring my indisputably great ideas to life. I am also very bad at naming my repos, so a translation table is provided below.
-
-I'm a developer in Bengaluru, studying computer science at BITS Pilani and CS & AI at Scaler School of Technology. If I can build it myself, I usually do.
+[Click Me!](<img alt="This still counts as a rickroll.&quot;." src="https://github.com/dangerouslyconfident/dangerouslyconfident/whatsthis/nice.gifdanger?raw=true" width="100%">)
+I'm a developer in Bengaluru, studying computer science at BITS Pilani and CS & AI at Scaler School of Technology.
 
 **[Website](https://aakashk.is-a.dev)** · **[Resume](https://aakashk.is-a.dev/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/aakash-krishnasamy/)** · **[Email](mailto:krishnasamyaakash@gmail.com)**
 
@@ -21,14 +21,14 @@ Every repo is named after whatever popped into my head while creating it. Here i
 | Whatever popped into my head | What it actually is | Made of |
 | --- | --- | --- |
 | [`doomray-ppo`](https://github.com/dangerouslyconfident/doomray-ppo) | An AI that plays Doom without seeing the screen, feeling its way around with 64 distance sensors. Finds keycards, opens doors, heads for the exit. Raised by a team of four. | Python, PyTorch, ViZDoom |
-| [`devforge`](https://github.com/dangerouslyconfident/devforge) | **FluxDictate.** You talk, it types, and nothing leaves your machine. There is no forge. | Python, FastAPI, Whisper, React |
+| [`devforge`](https://github.com/dangerouslyconfident/devforge) | **FluxDictate.** You talk, it types, and nothing leaves your machine. There is no forge (unbelievable!). | Python, FastAPI, Whisper, React |
 | [`flowState`](https://github.com/dangerouslyconfident/flowState) | A productivity app with daily time quotas, and a browser extension that stands between you and the distracting sites. A suspiciously sensible name. | React, Express, MongoDB |
-| [`subtrack`](https://github.com/dangerouslyconfident/subtrack) | Tracks your subscriptions so the money can go to Steam sales instead. Does not track submarines. [Try it](https://subtrack-mauve.vercel.app). | React, Tailwind CSS, Firebase |
+| [`subtrack`](https://github.com/dangerouslyconfident/subtrack) | Tracks your subscriptions so the money can go to Steam (all hail lord gaben) sales instead. Does not track submarines. [Try it](https://subtrack-mauve.vercel.app). | React, Tailwind CSS, Firebase |
 | [`ccbuildyourownshell`](https://github.com/dangerouslyconfident/ccbuildyourownshell) | They said build your own shell. I built my own shell. Pipelines, redirection, background jobs and all. | Java |
 | [`interYT`](https://github.com/dangerouslyconfident/interYT) | Interrogates YouTube videos for you, and reads the comments so you don't have to. | JavaScript, Gemini API |
 | [`mernlabt1`](https://github.com/dangerouslyconfident/mernlabt1) | **ShopKart**, an online store. Not a Wi-Fi password. | React, Express, MongoDB |
 | [`justanotherbudgetingapp`](https://github.com/dangerouslyconfident/justanotherbudgetingapp) | **PocketDepth.** It is, in fact, just another budgeting app. | JavaScript, HTML, CSS |
-| [`py-rng`](https://github.com/dangerouslyconfident/py-rng) | A fan game of Sol's RNG that lives in your terminal. You roll, the weather changes, you roll again. | Python |
+| [`py-rng`](https://github.com/dangerouslyconfident/py-rng) | A fan game of Sol's RNG that lives in your terminal. You roll, the weather changes, you roll again. Its my first ever github repo! | Python |
 
 ## My GitHub, counted by a robot
 
