@@ -4,7 +4,7 @@ I bring my indisputably great ideas to life. I am also very bad at naming my rep
 
 I'm a developer in Bengaluru, studying computer science at BITS Pilani and CS & AI at Scaler School of Technology.
 
-[Click Me?](https://github.com/dangerouslyconfident/dangerouslyconfident/nice.gif)
+[Click Me?](https://raw.githubusercontent.com/dangerouslyconfident/dangerouslyconfident/main/nice.gif)
 
 **[Website](https://aakashk.is-a.dev)** · **[Resume](https://aakashk.is-a.dev/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/aakash-krishnasamy/)** · **[Email](mailto:krishnasamyaakash@gmail.com)**
 
